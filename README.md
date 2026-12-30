@@ -74,43 +74,6 @@ I work with a combination of technologies across frontend, backend, databases, i
 ---
 
 <!-- ============================================ -->
-<!--          GITHUB STATISTICS & ACTIVITY        -->
-<!-- ============================================ -->
-
-## 📊 GitHub Statistics & Activity
-
-<div align="center">
-
-<img width="100%" src="https://raw.githubusercontent.com/MiniduJ/MiniduJ/output/profile-summary-cards-output/tokyonight/0-profile-details.svg" alt="Profile Details" />
-
-<br/>
-
-<img width="49%" src="https://raw.githubusercontent.com/MiniduJ/MiniduJ/output/profile-summary-cards-output/tokyonight/3-stats.svg" alt="GitHub Stats" />
-<img width="49%" src="https://raw.githubusercontent.com/MiniduJ/MiniduJ/output/profile-summary-cards-output/tokyonight/2-most-commit-language.svg" alt="Top Languages" />
-
-<br/>
-
-<img width="70%" src="https://streak-stats.demolab.com/?user=MiniduJ&theme=tokyonight&hide_border=true&ring=06B6D4&fire=06B6D4&currStreakLabel=06B6D4" alt="GitHub streak" />
-
-</div>
-
----
-
-<!-- ============================================ -->
-<!--               CONTRIBUTION SNAKE             -->
-<!-- ============================================ -->
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/MiniduJ/MiniduJ/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake animation" />
-
-</div>
-
----
-
-<!-- ============================================ -->
 <!--                    CONNECT                   -->
 <!-- ============================================ -->
 
